@@ -1,0 +1,324 @@
+[
+  {
+    "_id": "66f44c3d185bf78bdd5cfaf4",
+    "name": "Haunting Adeline",
+    "author": "H.D. Carlton",
+    "category": "Romance",
+    "description": "The Diamond. Death walks alongside me but the reaper is no match for me. I'm trapped in a world full of monsters dressed as men, and those who aren't as they seem. They won't keep me forever. I no longer recognize the person I've become. And I'm fighting to find my way back to the beast who hunts me in the night.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1727286333/vlzqd1bp8cudim7p5hxo.jpg",
+    "averageRating": 4,
+    "addedBy": "66f448cb185bf78bdd5cfa96",
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 4,
+        "_id": "66f44cc8185bf78bdd5cfb9f"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "Nice book",
+        "_id": "66f44cdc185bf78bdd5cfbc1",
+        "createdAt": "2024-09-25T17:48:12.569Z",
+        "updatedAt": "2024-09-25T17:48:12.569Z"
+      }
+    ],
+    "createdAt": "2024-09-25T17:45:33.708Z",
+    "updatedAt": "2024-09-25T17:48:12.569Z"
+  },
+  {
+    "_id": "66f44683185bf78bdd5cfa1a",
+    "name": "The Call of Cthulhu",
+    "author": "H. P. Lovecraft",
+    "category": "Fiction",
+    "description": "\"The Call of Cthulhu\" is a famous short story written by American author H.P. Lovecraft in 1928. The story follows a young man tasked with editing the papers of a recently deceased professor, who had been investigating a mysterious cult that worships the ancient deity Cthulhu.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1727284866/gqk6qndaduirn4c0b9bk.jpg",
+    "averageRating": 4.5,
+    "addedBy": "66a87c08d1b7868bc05e12c4",
+    "ratings": [
+      {
+        "user": "66f448cb185bf78bdd5cfa96",
+        "rating": 5,
+        "_id": "66f44cff185bf78bdd5cfc10"
+      },
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 4,
+        "_id": "674571cbe2151e949badfb79"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "66f448cb185bf78bdd5cfa96",
+        "review": "Nice mythological book",
+        "_id": "66f44d07185bf78bdd5cfc16",
+        "createdAt": "2024-09-25T17:48:55.445Z",
+        "updatedAt": "2024-09-25T17:48:55.445Z"
+      }
+    ],
+    "createdAt": "2024-09-25T17:21:07.211Z",
+    "updatedAt": "2024-11-26T06:59:23.926Z"
+  },
+  {
+    "_id": "66f100f745752f6dc29bf40b",
+    "name": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "category": "Fiction",
+    "description": "The Kite Runner is a novel written by Khaled Hosseini, published in 2003. The story takes place in Afghanistan and follows the life of Amir, a young boy, and his relationship with Hassan, the son of their Hazara servant. The novel explores themes of guilt, redemption, and the complexities of human relationships.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1727070455/x8fg9xmxhxbrbiw19iua.jpg",
+    "averageRating": 5,
+    "addedBy": "66a87c08d1b7868bc05e12c4",
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 5,
+        "_id": "66f1010545752f6dc29bf421"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "This is an amazing novel to start reading.",
+        "_id": "66f1011845752f6dc29bf427",
+        "createdAt": "2024-09-23T05:48:08.291Z",
+        "updatedAt": "2024-09-23T05:48:08.291Z"
+      }
+    ],
+    "createdAt": "2024-09-23T05:47:35.841Z",
+    "updatedAt": "2024-09-23T05:48:08.291Z"
+  },
+  {
+    "_id": "66af179fe46c462b92cb7c04",
+    "name": "Love Master",
+    "author": "Jordi",
+    "category": "Romance",
+    "description": "lorem 50",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722750878/ukzhv2oyni7ajimj6alz.jpg",
+    "averageRating": 4,
+    "addedBy": "66af1656e46c462b92cb7bd2",
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 4,
+        "_id": "66afcb1145752f6dc29bef49"
+      }
+    ],
+    "reviews": [],
+    "createdAt": "2024-08-04T05:54:39.204Z",
+    "updatedAt": "2024-08-04T18:40:17.168Z"
+  },
+  {
+    "_id": "66a901df34ae16ee850cc678",
+    "name": "Social Media Marketing All-in-One For Dummies",
+    "author": "Jan Zimmerman",
+    "category": "Non-Fiction",
+    "description": "This book gives us insights about modern day social marketing strategies which helps us to grow more on the social sites.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722352094/fweapcyknj9lcjrjjmus.jpg",
+    "addedBy": "66a87c08d1b7868bc05e12c4",
+    "createdAt": "2024-07-30T15:08:15.392Z",
+    "updatedAt": "2024-08-04T05:36:13.545Z",
+    "averageRating": 4.5,
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 4,
+        "_id": "66aa33c7bd002a2391e29a45"
+      },
+      {
+        "user": "669b4a8c7174d4a2b431808b",
+        "rating": 5,
+        "_id": "66aa5af47bc304e2fc498fa9"
+      }
+    ],
+    "reviews": [
+      {
+        "review": "Very nice book",
+        "user": "669b4a8c7174d4a2b431808b",
+        "_id": "66ab1c8adf79dd3c40717dff",
+        "createdAt": "2024-08-01T06:10:51.690Z",
+        "updatedAt": "2024-08-01T06:10:51.690Z"
+      },
+      {
+        "review": "Reviewed again",
+        "user": "669b4a8c7174d4a2b431808b",
+        "_id": "66ab1f0315c154fc3a025df3",
+        "createdAt": "2024-08-01T06:10:51.693Z",
+        "updatedAt": "2024-08-01T06:10:51.693Z"
+      },
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "This is a very good book to get a basic understanding of social medial marketing.",
+        "_id": "66ab41058835309618f5f4e3",
+        "createdAt": "2024-08-01T08:02:13.268Z",
+        "updatedAt": "2024-08-01T08:02:13.268Z"
+      },
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "Another review",
+        "_id": "66ab41a18835309618f5f529",
+        "createdAt": "2024-08-01T08:04:49.816Z",
+        "updatedAt": "2024-08-01T08:04:49.816Z"
+      },
+      {
+        "user": "66af129ce46c462b92cb7a4a",
+        "review": "nice book",
+        "_id": "66af134de46c462b92cb7a82",
+        "createdAt": "2024-08-04T05:36:13.544Z",
+        "updatedAt": "2024-08-04T05:36:13.544Z"
+      }
+    ]
+  },
+  {
+    "_id": "66a8ff56ac75b60edcddfe37",
+    "name": "HTML & XHTML: The Definitive Guide (6th Edition)",
+    "author": "Chuck Musciano",
+    "category": "Academic and Professional",
+    "description": "This book is a guide to HTML and XHTML.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722351446/a10nd68ic0lfhmhqotwm.jpg",
+    "addedBy": "66a87c08d1b7868bc05e12c4",
+    "createdAt": "2024-07-30T14:57:26.858Z",
+    "updatedAt": "2024-07-31T17:50:43.973Z",
+    "averageRating": 4,
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 5,
+        "_id": "66aa59837bc304e2fc498f68"
+      },
+      {
+        "user": "669b4a8c7174d4a2b431808b",
+        "rating": 3,
+        "_id": "66aa79737bc304e2fc49900f"
+      }
+    ],
+    "reviews": []
+  },
+  {
+    "_id": "66a88313ee0f103c0a54a572",
+    "name": "Day Trading Options: Profiting from Price Distortions in Very Brief Time Frames",
+    "author": "Jeff Augen",
+    "category": "Academic and Professional",
+    "description": "This is a finance book about day trading which tells about profit and loss in trading.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722319634/lv7jy6tofbtor6uteiyo.jpg",
+    "addedBy": "66a87c08d1b7868bc05e12c4",
+    "createdAt": "2024-07-30T06:07:15.361Z",
+    "updatedAt": "2024-08-04T05:55:46.810Z",
+    "averageRating": 4,
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 5,
+        "_id": "66af04de7248871992001bed"
+      },
+      {
+        "user": "66af1656e46c462b92cb7bd2",
+        "rating": 2,
+        "_id": "66af17bbe46c462b92cb7c2c"
+      },
+      {
+        "user": "66af1656e46c462b92cb7bd2",
+        "rating": 5,
+        "_id": "66af17bbe46c462b92cb7c34"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "Nice book to start trading.",
+        "_id": "66af04ee7248871992001bf7",
+        "createdAt": "2024-08-04T04:34:54.504Z",
+        "updatedAt": "2024-08-04T04:34:54.504Z"
+      },
+      {
+        "user": "66af1656e46c462b92cb7bd2",
+        "review": "I used to be poor and after reading this book I'm even poorer",
+        "_id": "66af17e2e46c462b92cb7c3e",
+        "createdAt": "2024-08-04T05:55:46.810Z",
+        "updatedAt": "2024-08-04T05:55:46.810Z"
+      }
+    ]
+  },
+  {
+    "_id": "66a3d617a3ea95a30c979332",
+    "name": "City of Rocks",
+    "author": "Dave Bingham",
+    "category": "Travel",
+    "description": "A travel book about city of rocks.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722013206/vjri1oatvnffgtlp0khk.jpg",
+    "addedBy": "669b4a8c7174d4a2b431808b",
+    "createdAt": "2024-07-26T17:00:07.738Z",
+    "updatedAt": "2024-08-03T19:04:50.619Z",
+    "averageRating": 5,
+    "ratings": [
+      {
+        "user": "669b4a8c7174d4a2b431808b",
+        "rating": 5,
+        "_id": "66abca219bfcc730b40359be"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "669b4a8c7174d4a2b431808b",
+        "review": "A very nice book to learn more about rock climbing. The author gives insights about rock climbing.",
+        "_id": "66abcace9bfcc730b4035a00",
+        "createdAt": "2024-08-01T17:50:06.012Z",
+        "updatedAt": "2024-08-01T17:50:06.012Z"
+      },
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "Good book",
+        "_id": "66ae7f52bf12756dbd9e36a5",
+        "createdAt": "2024-08-03T19:04:50.617Z",
+        "updatedAt": "2024-08-03T19:04:50.617Z"
+      }
+    ]
+  },
+  {
+    "_id": "66a3d415a3ea95a30c97932f",
+    "name": "Chemistry",
+    "author": "Sidberg",
+    "category": "Academic and Professional",
+    "description": "A chemistry book.",
+    "image": "http://res.cloudinary.com/g4m3r/image/upload/v1722012692/h19bemch91jvbcweplcc.jpg",
+    "addedBy": "669b4a8c7174d4a2b431808b",
+    "createdAt": "2024-07-26T16:51:33.773Z",
+    "updatedAt": "2024-08-04T05:05:18.333Z",
+    "averageRating": 4.5,
+    "ratings": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 4,
+        "_id": "66ae4ba9a4b02d9aecf549b9"
+      },
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "rating": 5,
+        "_id": "66af0bfbd9b3f1af1f5e8135"
+      }
+    ],
+    "reviews": [
+      {
+        "user": "66a87c08d1b7868bc05e12c4",
+        "review": "Good book to learn chemistry.",
+        "_id": "66af0c0ed9b3f1af1f5e8141",
+        "createdAt": "2024-08-04T05:05:18.333Z",
+        "updatedAt": "2024-08-04T05:05:18.333Z"
+      }
+    ]
+  },
+  {
+    "averageRating": 0,
+    "_id": "66a1cf6be8eb0f422781d9da",
+    "name": "book1",
+    "author": "amit",
+    "category": "Fiction",
+    "description": "my first book",
+    "image": "https://i.imghippo.com/files/A82as1721705507.png",
+    "addedBy": "669b4a8c7174d4a2b431808b",
+    "createdAt": "2024-07-25T04:07:07.879Z",
+    "updatedAt": "2024-07-25T04:07:07.879Z",
+    "ratings": [],
+    "reviews": []
+  }
+]

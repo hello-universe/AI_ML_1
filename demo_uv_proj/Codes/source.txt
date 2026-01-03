@@ -1,0 +1,2 @@
+Hello, I am inside source.txt.
+This is a sample text
